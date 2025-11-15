@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello World!</title>
+
+  </head>
+  <body>
+  <h1>MLTL Tool – Input Panels</h1>
+  
+  <label id="upload-btn">
+    Upload File
+    <input id="file-input" type="file" accept=".txt,.csv,.map,.c2po" hidden />
+  </label>
+
+  <div id="tabs">
+    <button class="tab active" data-panel="requirements">Requirements</button>
+    <button class="tab" data-panel="map">Map</button>
+    <button class="tab" data-panel="trace">Trace</button>
+  </div>
+
+  <!-- <div id="tab-bar">
+    <button class="tab active" data-panel="requirements">requirements.c2po</button>
+    <button class="tab" data-panel="map">signals.map</button>
+    <button class="tab" data-panel="trace">trace.csv</button>
+  </div> -->
+
+
+
+  <textarea id="text-area" placeholder="Paste text here or upload a file…"></textarea>
+
+  <button id="run-unsat" class="action-btn">Run UNSAT Core</button>
+  <!-- Renderer logic -->
+  <script type="module" src="./src/renderer.ts"></script>
+</body>
+
+
+</html>

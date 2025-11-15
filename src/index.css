@@ -1,0 +1,83 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fadbec;
+}
+
+#upload-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+#text-area {
+  width: 95%;
+  height: 70vh;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+  white-space: pre-wrap;
+  background: white;
+}
+
+.tab.empty {
+  background: #fca5a5; /* soft red */
+  color: #7f1d1d;
+}
+
+#tab-bar {
+  display: flex;
+  background: #e5e7eb;
+  padding: 4px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.tab {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  background: #d4d4d8; /* darker gray for inactive tabs */
+  color: #111;
+  border-radius: 6px 6px 0 0;
+  margin-right: 4px;
+}
+
+.tab.active {
+  background: white; /* match editor background */
+  border-bottom: 1px solid white;
+}
+
+#text-area {
+  background: white;
+  margin-top: -2px; /* align with active tab */
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.action-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #4338ca;
+}
+
+.action-btn:active {
+  background: #3730a3;
+}
